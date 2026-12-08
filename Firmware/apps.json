@@ -64,14 +64,6 @@
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.essentialapps"
   },
   {
-    "app_id": "com.nothing.user.center",
-    "title": "Nothing Account",
-    "version": "17.06.02",
-    "changelog": "Bug fixes and improvements",
-    "updated_at": "2026-10-21",
-    "play_url": "https://play.google.com/store/apps/details?id=com.nothing.user.center"
-  },
-  {
     "app_id": "com.nothing.games",
     "title": "Games",
     "version": "1.0.2",
@@ -80,12 +72,12 @@
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.games"
   },
   {
-    "app_id": "com.nothing.essential.search",
-    "title": "Essential Search",
-    "version": "1.0.3",
-    "changelog": "🛠️ General bug fixes and performance improvements.",
-    "updated_at": "2026-01-30",
-    "play_url": "https://play.google.com/store/apps/details?id=com.nothing.essential.search"
+    "app_id": "com.nothing.user.center",
+    "title": "Nothing Account",
+    "version": "17.06.02",
+    "changelog": "Bug fixes and improvements",
+    "updated_at": "2026-10-21",
+    "play_url": "https://play.google.com/store/apps/details?id=com.nothing.user.center"
   },
   {
     "app_id": "com.nothing.glyph.composer",
@@ -94,6 +86,14 @@
     "changelog": "👾 General bug fixes & minor experience improvements\n💬 Support Japanese Ndot font\n🛠️ Support change the font in Settings-Experimental features",
     "updated_at": "2025-07-08",
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.glyph.composer"
+  },
+  {
+    "app_id": "com.nothing.essential.search",
+    "title": "Essential Search",
+    "version": "1.0.3",
+    "changelog": "🛠️ General bug fixes and performance improvements.",
+    "updated_at": "2026-01-30",
+    "play_url": "https://play.google.com/store/apps/details?id=com.nothing.essential.search"
   },
   {
     "app_id": "com.nothing.icon",
@@ -118,5 +118,13 @@
     "changelog": "1. Bug fixes and improvements",
     "updated_at": "2026-11-30",
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.smartcenter"
+  },
+  {
+    "app_id": "com.nothing.napkin",
+    "title": "Essential",
+    "version": "1.0.9",
+    "changelog": "Bug fixes and improvements",
+    "updated_at": "2026-12-08",
+    "play_url": "https://play.google.com/store/apps/details?id=com.nothing.napkin"
   }
 ]
