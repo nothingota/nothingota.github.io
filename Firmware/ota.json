@@ -288,6 +288,16 @@
   "PacmanPro": [
     {
       "title": "Nothing Phone (2a) Plus",
+      "version": "Nothing OS C5.0-261203-1421",
+      "codename": "PacmanPro",
+      "source_fingerprint": "Nothing/PacmanProIND/PacmanPro:17/CP2A.260605.016/2611121938:user/release-keys",
+      "fingerprint": "Nothing/PacmanPro/PacmanPro:17/CP2A.260605.016/2612031421:user/release-keys|Nothing/PacmanProEEA/PacmanPro:17/CP2A.260605.016/2612031421:user/release-keys|Nothing/PacmanProIND/PacmanPro:17/CP2A.260605.016/2612031421:user/release-keys",
+      "ota_url": "https://android.googleapis.com/packages/ota-api/package/a90968c7c0ed9fe75923912ba464929ccd38e389.zip",
+      "changelog": "<h3>What's New in This Update</h3>\n<b>General Improvements and Bug Fixes</b><br>\n<br>\n🕰️ Improved display stability for Micrographics clock face and fixed truncated status bar time in certain cases.<br>\n🫧 Optimised widget stability and responsiveness under the Translucent theme and Atmosphere effect.<br>\n🔔 Fixed an issue where the notification volume icon didn't update when muting or unmuting using the slider in Sound & Vibration.<br>\n📷 Enhanced overall camera stability.<br>\n⚙️ Enhanced overall system stability and performance.<br>\n<br>\n<b>Notes:</b><br>\nYour device may use more power and feel warmer during installation. Performance will return to normal after the update is complete.<br>",
+      "extracted_at": "2026-12-08 10:03:44 UTC"
+    },
+    {
+      "title": "Nothing Phone (2a) Plus",
       "version": "Nothing OS C5.0-261112-1938",
       "codename": "PacmanPro",
       "source_fingerprint": "Nothing/PacmanProIND/PacmanPro:16/BP2A.250605.031.A3/2609281201:user/release-keys",
