@@ -34,9 +34,9 @@
   {
     "app_id": "com.nothing.weather",
     "title": "Nothing Weather",
-    "version": "3.4.1",
+    "version": "3.4.5",
     "changelog": "🛠️ General bug fixes and enhanced user experience.",
-    "updated_at": "2026-10-20",
+    "updated_at": "2026-12-11",
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.weather"
   },
   {
@@ -80,20 +80,20 @@
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.essentialapps"
   },
   {
-    "app_id": "com.nothing.games",
-    "title": "Games",
-    "version": "1.0.2",
-    "changelog": "Welcome to Games! Dive into simple, fast, and engaging experiences designed to help you unwind. Ready for your next adventure? Just tap and play!",
-    "updated_at": "2026-05-13",
-    "play_url": "https://play.google.com/store/apps/details?id=com.nothing.games"
-  },
-  {
     "app_id": "com.nothing.user.center",
     "title": "Nothing Account",
     "version": "17.06.02",
     "changelog": "Bug fixes and improvements",
     "updated_at": "2026-10-21",
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.user.center"
+  },
+  {
+    "app_id": "com.nothing.games",
+    "title": "Games",
+    "version": "1.0.2",
+    "changelog": "Welcome to Games! Dive into simple, fast, and engaging experiences designed to help you unwind. Ready for your next adventure? Just tap and play!",
+    "updated_at": "2026-05-13",
+    "play_url": "https://play.google.com/store/apps/details?id=com.nothing.games"
   },
   {
     "app_id": "com.nothing.glyph.composer",
