@@ -10,9 +10,9 @@
   {
     "app_id": "com.nothing.napkin",
     "title": "Essential",
-    "version": "1.2.0",
-    "changelog": "Bug fixes and improvements",
-    "updated_at": "2026-12-14",
+    "version": "1.4.0",
+    "changelog": "Audio and transcripts now stay in sync. Follow along as you listen, or scroll through the transcript to jump to any moment in your recording.\nIt’s now easier to choose whether to keep your audio recordings in Settings.\nPerformance and reliability improvements.",
+    "updated_at": "2026-12-18",
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.napkin"
   },
   {
