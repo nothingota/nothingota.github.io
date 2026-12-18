@@ -2,9 +2,9 @@
   {
     "app_id": "com.nothing.smartcenter",
     "title": "Nothing X",
-    "version": "3.10.6",
+    "version": "3.10.7",
     "changelog": "1. Bug fixes and improvements",
-    "updated_at": "2026-12-09",
+    "updated_at": "2026-12-18",
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.smartcenter"
   },
   {
@@ -80,20 +80,20 @@
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.essentialapps"
   },
   {
-    "app_id": "com.nothing.user.center",
-    "title": "Nothing Account",
-    "version": "17.06.02",
-    "changelog": "Bug fixes and improvements",
-    "updated_at": "2026-10-21",
-    "play_url": "https://play.google.com/store/apps/details?id=com.nothing.user.center"
-  },
-  {
     "app_id": "com.nothing.games",
     "title": "Games",
     "version": "1.0.2",
     "changelog": "Welcome to Games! Dive into simple, fast, and engaging experiences designed to help you unwind. Ready for your next adventure? Just tap and play!",
     "updated_at": "2026-05-13",
     "play_url": "https://play.google.com/store/apps/details?id=com.nothing.games"
+  },
+  {
+    "app_id": "com.nothing.user.center",
+    "title": "Nothing Account",
+    "version": "17.06.02",
+    "changelog": "Bug fixes and improvements",
+    "updated_at": "2026-10-21",
+    "play_url": "https://play.google.com/store/apps/details?id=com.nothing.user.center"
   },
   {
     "app_id": "com.nothing.glyph.composer",
