@@ -2,6 +2,16 @@
   "Pong": [
     {
       "title": "Nothing Phone (2)",
+      "version": "Nothing OS B4.1-261214-1237",
+      "codename": "Pong",
+      "source_fingerprint": "Nothing/Pong/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2610141615:user/release-keys",
+      "fingerprint": "Nothing/Pong/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2612141237:user/release-keys|Nothing/PongEEA/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2612141237:user/release-keys|Nothing/PongIND/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2612141237:user/release-keys",
+      "ota_url": "https://android.googleapis.com/packages/ota-api/package/ae5ba1aa98f77d36fc9d9b2d4a6f8a44e5d98c9c.zip",
+      "changelog": "<h3>What's New in This Update</h3>\n<b>General Improvements and Bug Fixes</b><br>\n<br>\n⚙️ Enhanced overall system stability.<br>\n🛡️ Updated to December 2026 security patch.<br>\n<br>\n<b>Notes:</b><br>\nYour device may use more power and feel warmer during installation. Performance will return to normal after the update is complete.<br>",
+      "extracted_at": "2026-12-22 10:10:46 UTC"
+    },
+    {
+      "title": "Nothing Phone (2)",
       "version": "Nothing OS B4.1-261014-1615",
       "codename": "Pong",
       "source_fingerprint": "Nothing/Pong/Pong:16/BQ2A.250721.001-BP2A.250605.031.A3/2608181726:user/release-keys",
