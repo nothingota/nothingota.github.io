@@ -10,7 +10,7 @@ A community-built Android app that tracks the latest **Nothing OS** firmware, ch
 
 <br>
 
-<a href="https://nothingota.github.io/Firmware/NothingFirmware-release.apk">
+<a href="https://nothingota.github.io/Firmware/NothingFirmware.apk">
   <img src="https://img.shields.io/badge/Download_APK-Direct_Download-D71921?style=for-the-badge&logo=android&logoColor=white" alt="Download APK" />
 </a>
 
